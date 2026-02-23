@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-pata-orange: #ff6600;
+  --color-pata-orange-light: #ff8833;
+  --color-pata-green: #28a745;
+  --color-pata-purple: #6c5ce7;
+  --color-pata-gold: #ffd700;
+  --color-pata-brown: #8b4513;
+  --color-pata-red: #c30000;
+
+  --font-oswald: 'Oswald', sans-serif;
+  --font-open-sans: 'Open Sans', sans-serif;
+
+  --animate-marquee-horizontal: marquee-horizontal 40s linear infinite;
+
+  @keyframes marquee-horizontal {
+    0% {
+      transform: translateX(0);
+    }
+
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+body {
+  font-family: var(--font-open-sans);
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-oswald);
+}
+
+.clip-path-banner {
+  clip-path: polygon(5% 0%, 100% 0%, 95% 100%, 0% 100%);
+}
+
+@media (max-width: 768px) {
+  .clip-path-banner {
+    clip-path: none;
+  }
+}
